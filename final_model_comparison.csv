@@ -1,6 +1,0 @@
-Model,Test Accuracy (%)
-Logistic Regression,91.41
-Naive Bayes,90.03
-SVM,91.33
-RoBERTa 25K,93.46052631578947
-RoBERTa 80K,94.38157894736841
